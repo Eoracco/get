@@ -3,45 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Opening the App Store…</title>
-
-<!-- Redirect #1: fires before anything renders. replace() keeps this page
-     out of history, so Back returns to the ad, not into a loop. -->
-<script>
-  location.replace("https://apps.apple.com/us/app/twotake-9-16-16-9-camera/id6802524670");
-</script>
-
-<!-- Redirect #2: fallback if JavaScript is blocked. -->
-<meta http-equiv="refresh" content="0; url=https://apps.apple.com/us/app/twotake-9-16-16-9-camera/id6802524670">
-
-<link rel="canonical" href="https://apps.apple.com/us/app/twotake-9-16-16-9-camera/id6802524670">
-<meta name="robots" content="noindex">
-
+<title>TwoTake — One take. Two formats.</title>
+<meta name="description" content="TwoTake records 9:16 vertical and 16:9 horizontal at the same time on your iPhone. Shoot once, post everywhere.">
+<meta name="apple-itunes-app" content="app-id=6802524670">
 <style>
   :root { color-scheme: dark; }
-  html, body { height: 100%; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { min-height: 100%; margin: 0; }
   body {
-    background: #0b0b0c;
-    color: #f2f2f2;
-    font: 400 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(120% 80% at 50% 0%, #1a1a20 0%, #0b0b0c 60%);
+    color: #f4f4f6;
+    font: 400 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    text-align: center; padding: 24px;
+    text-align: center; padding: 48px 20px;
     -webkit-font-smoothing: antialiased;
   }
-  h1 { font-size: 22px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
-  p  { margin: 0 0 28px; color: #9a9a9e; font-size: 15px; }
-  a.btn {
-    display: inline-block; padding: 14px 28px; border-radius: 999px;
-    background: #fff; color: #0b0b0c; text-decoration: none;
-    font-weight: 600; font-size: 16px;
+  .wrap { max-width: 440px; width: 100%; }
+  .mark {
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase;
+    color: #85858f; margin: 0 0 22px;
   }
-  a.btn:active { opacity: .8; }
+  h1 {
+    font-size: 38px; line-height: 1.08; font-weight: 700;
+    letter-spacing: -0.03em; margin: 0 0 14px;
+  }
+  .sub { font-size: 17px; color: #a6a6b0; margin: 0 0 34px; }
+  .btn {
+    display: block; width: 100%; padding: 17px 24px; border-radius: 14px;
+    background: #fff; color: #0b0b0c; text-decoration: none;
+    font-weight: 600; font-size: 17px; letter-spacing: -0.01em;
+  }
+  .btn:active { transform: scale(.985); }
+  .free { margin: 14px 0 0; font-size: 14px; color: #74747e; }
+  ul {
+    list-style: none; padding: 0; margin: 40px 0 0;
+    text-align: left; display: inline-block;
+  }
+  li { color: #b8b8c2; font-size: 15.5px; margin: 11px 0; padding-left: 26px; position: relative; }
+  li::before {
+    content: ""; position: absolute; left: 6px; top: 9px;
+    width: 5px; height: 5px; border-radius: 50%; background: #6e6e78;
+  }
+  @media (max-width: 380px) { h1 { font-size: 32px; } }
 </style>
 </head>
 <body>
-  <h1>Opening the App Store…</h1>
-  <p>TwoTake &middot; Vertical + Wide Video at Once</p>
-  <a class="btn" href="https://apps.apple.com/us/app/twotake-9-16-16-9-camera/id6802524670">Download TwoTake</a>
+  <div class="wrap">
+    <p class="mark">TwoTake</p>
+    <h1>One take.<br>Two formats.</h1>
+    <p class="sub">Records 9:16 vertical and 16:9 horizontal at the same time, on your iPhone.</p>
+
+    <a class="btn" href="https://apps.apple.com/us/app/twotake-9-16-16-9-camera/id6802524670">Download on the App Store</a>
+    <p class="free">Free &middot; iPhone &middot; No account needed</p>
+
+    <ul>
+      <li>Two videos from one take — vertical for TikTok, horizontal for YouTube</li>
+      <li>Dual Camera films you and the scene together</li>
+      <li>Teleprompter right under the lens</li>
+      <li>Auto Captions, made on your iPhone</li>
+    </ul>
+  </div>
 </body>
 </html>
